@@ -1,0 +1,11 @@
+Project Name: DevOps Lab 1
+Project Owner: Veena N
+Department: PMO
+
+Project Objectives:
+1. Learn Git version control.
+2. Create and manage GitHub repositories.
+3. Perform local commits.
+4. Synchronize local and remote repositories.
+
+Project Status: In Progress
